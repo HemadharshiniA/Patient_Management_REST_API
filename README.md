@@ -40,14 +40,14 @@ DELETE
 
 ## Learning Concepts Covered
 
- ---REST API
- ---MVC Architecture
- ---CRUD Operations
- ---Routing using .htaccess
- ---JSON Encoding & Decoding
- ---HTTP Methods
- ---MySQL Database Connection
- ---API Testing using Postman
+ - REST API
+ - MVC Architecture
+ - CRUD Operations
+ - Routing using .htaccess
+ - JSON Encoding & Decoding
+ - HTTP Methods
+ - MySQL Database Connection
+ - API Testing using Postman
 
 ## Author
 
